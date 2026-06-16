@@ -1,0 +1,34 @@
+---
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllArticles, getArticleCardsByCategory } from "../lib/articles";
+
+const articles = await getAllArticles();
+// Article cards below are pulled from src/content/articles by category.
+const guides = getArticleCardsByCategory(articles, "Experiences");
+---
+
+<BaseLayout title="Experiences" description="Morocco travel experiences explained clearly before you book.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Experiences</span>
+      <h1>Understand the experience before you book it.</h1>
+      <p>
+        These guide shells will help travelers decide what is worthwhile,
+        what needs planning, and what may not suit their route.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class:list={["container", guides.length > 0 && "guide-grid"]}>
+      {guides.length > 0 ? (
+        guides.map((guide) => <ArticleCard {...guide} />)
+      ) : (
+        <aside class="note-card">
+          <p>Experience articles added to the Markdown collection will appear here automatically.</p>
+        </aside>
+      )}
+    </div>
+  </section>
+</BaseLayout>

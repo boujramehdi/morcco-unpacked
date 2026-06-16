@@ -1,0 +1,35 @@
+---
+interface Props {
+  id?: string;
+  title: string;
+  description: string;
+  category: string;
+  image?: string;
+  href?: string;
+  dateModified?: Date | string;
+}
+
+const { id, title, description, category, image, href = "/guides", dateModified } = Astro.props;
+const updatedDate = dateModified ? new Date(dateModified) : null;
+const updatedLabel = updatedDate
+  ? new Intl.DateTimeFormat("en", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    }).format(updatedDate)
+  : "";
+const updatedIso = updatedDate?.toISOString().slice(0, 10);
+---
+
+<article id={id} class:list={["article-card", image && "article-card--image"]}>
+  {image && <div class="article-card__image" style={`background-image: url("${image}")`}></div>}
+  <div class="article-card__body">
+    <div class="article-card__meta">
+      <span class="label">{category}</span>
+      {updatedIso && <time datetime={updatedIso}>Updated {updatedLabel}</time>}
+    </div>
+    <h3>{title}</h3>
+    <p>{description}</p>
+    <a class="article-card__link" href={href}>Read guide</a>
+  </div>
+</article>

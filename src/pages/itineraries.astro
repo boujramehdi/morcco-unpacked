@@ -1,0 +1,34 @@
+---
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllArticles, getArticleCardsByCategory } from "../lib/articles";
+
+const articles = await getAllArticles();
+// Article cards below are pulled from src/content/articles by category.
+const guides = getArticleCardsByCategory(articles, "Itineraries");
+---
+
+<BaseLayout title="Itineraries" description="Morocco itinerary ideas with realistic pacing.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Itineraries</span>
+      <h1>Routes shaped around real travel time.</h1>
+      <p>
+        These itinerary shells will become practical route guides with pacing,
+        transport notes, and decisions that matter.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class:list={["container", guides.length > 0 && "guide-grid", guides.length > 0 && "guide-grid--two"]}>
+      {guides.length > 0 ? (
+        guides.map((guide) => <ArticleCard {...guide} />)
+      ) : (
+        <aside class="note-card">
+          <p>Itinerary articles added to the Markdown collection will appear here automatically.</p>
+        </aside>
+      )}
+    </div>
+  </section>
+</BaseLayout>

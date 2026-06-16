@@ -1,0 +1,13 @@
+---
+interface Props {
+  title?: string;
+  text?: string;
+}
+
+const { title = "Local perspective", text } = Astro.props;
+---
+
+<aside class="article-callout article-callout--local">
+  <h3>{title}</h3>
+  {text ? <p>{text}</p> : <slot />}
+</aside>

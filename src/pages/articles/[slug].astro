@@ -1,0 +1,106 @@
+---
+import { render } from "astro:content";
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import AuthorBox from "../../components/AuthorBox.astro";
+import CTABox from "../../components/CTABox.astro";
+import FAQ from "../../components/FAQ.astro";
+import QuickFactsTable from "../../components/QuickFactsTable.astro";
+import RelatedGuides from "../../components/RelatedGuides.astro";
+import ShortAnswerBox from "../../components/ShortAnswerBox.astro";
+import {
+  getAllArticles,
+  getArticleCards,
+  getArticleSlug,
+  getCategoryPath,
+  getRelatedArticleCards,
+  getSafeArticleImage,
+} from "../../lib/articles";
+
+const toIsoDate = (date: Date | string) => new Date(date).toISOString().slice(0, 10);
+
+const getReadingTime = (body = "") => {
+  const words = body.trim().split(/\s+/).filter(Boolean).length;
+  return `${Math.max(1, Math.ceil(words / 220))} min read`;
+};
+
+export async function getStaticPaths() {
+  const articles = await getAllArticles();
+
+  return articles.map((article) => ({
+    params: { slug: article.data.slug ?? article.slug ?? article.id },
+    props: { article, articles },
+  }));
+}
+
+const { article, articles } = Astro.props;
+const { Content, headings } = await render(article);
+const data = article.data;
+
+const currentSlug = getArticleSlug(article);
+const relatedGuides = getRelatedArticleCards(articles, data.relatedGuides, currentSlug);
+const sidebarLinks = getArticleCards(articles)
+  .filter((card) => card.href !== `/articles/${currentSlug}/`)
+  .slice(0, 3)
+  .map((card) => ({ label: card.title, href: card.href }));
+
+const toc = [
+  { id: "short-answer", label: "Short answer" },
+  ...(data.quickFacts.length > 0 ? [{ id: "quick-facts", label: "Quick facts" }] : []),
+  ...headings
+    .filter((heading) => heading.depth === 2)
+    .map((heading) => ({ id: heading.slug, label: heading.text })),
+  ...(data.faqs.length > 0 ? [{ id: "faq", label: "FAQ" }] : []),
+];
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: data.category, href: getCategoryPath(data.category) },
+  { label: data.title },
+];
+
+const heroImage = getSafeArticleImage(data.featuredImage);
+---
+
+<ArticleLayout
+  title={data.title}
+  description={data.description}
+  category={data.category}
+  author={data.author}
+  publishedDate={toIsoDate(data.datePublished)}
+  updatedDate={toIsoDate(data.dateModified)}
+  readingTime={getReadingTime(article.body)}
+  heroImage={heroImage}
+  heroAlt={data.featuredImageAlt ?? data.title}
+  breadcrumbs={breadcrumbs}
+  toc={toc}
+  faqs={data.faqs}
+  sidebarLinks={sidebarLinks}
+>
+  <ShortAnswerBox id="short-answer" answer={data.shortAnswer} />
+
+  {data.quickFacts.length > 0 && (
+    <section id="quick-facts">
+      <QuickFactsTable facts={data.quickFacts} />
+    </section>
+  )}
+
+  <Content />
+
+  <CTABox
+    title="Planning your first Morocco trip?"
+    description="Use Morocco Unpacked to compare routes, pace, and practical tradeoffs before you book anything."
+    href="/plan-your-trip"
+    buttonLabel="Plan Your Trip"
+  />
+
+  {data.faqs.length > 0 && <FAQ items={data.faqs} />}
+
+  {relatedGuides.length > 0 && <RelatedGuides guides={relatedGuides} />}
+
+  <AuthorBox
+    name={data.author}
+    initials="MU"
+    title="Editorial trust"
+    bio="Morocco Unpacked is an independent Morocco travel reference helping travelers plan smarter with clear guides, local perspective, and honest practical advice."
+  />
+</ArticleLayout>

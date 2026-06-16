@@ -1,0 +1,302 @@
+---
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import AuthorBox from "../../components/AuthorBox.astro";
+import AvoidThisBox from "../../components/AvoidThisBox.astro";
+import CTABox from "../../components/CTABox.astro";
+import FAQ from "../../components/FAQ.astro";
+import LocalNoteBox from "../../components/LocalNoteBox.astro";
+import QuickFactsTable from "../../components/QuickFactsTable.astro";
+import RelatedGuides from "../../components/RelatedGuides.astro";
+import ShortAnswerBox from "../../components/ShortAnswerBox.astro";
+
+const title = "Morocco Travel Advice for First-Time Visitors";
+const description =
+  "Honest Morocco travel advice for first-time visitors: safety, taxis, money, scams, dress code, transport, and local tips before you go.";
+
+const breadcrumbs = [
+  { label: "Home", href: "/" },
+  { label: "Travel Advice", href: "/travel-advice" },
+  { label: "Morocco Travel Advice" },
+];
+
+const toc = [
+  { id: "short-answer", label: "Short answer" },
+  { id: "quick-facts", label: "Quick facts" },
+  { id: "is-morocco-good-for-first-time-visitors", label: "Is Morocco good for first-time visitors?" },
+  { id: "is-morocco-safe-for-tourists", label: "Is Morocco safe for tourists?" },
+  { id: "how-does-money-work-in-morocco", label: "How does money work?" },
+  { id: "how-should-you-get-around-morocco", label: "How should you get around?" },
+  { id: "what-should-you-avoid", label: "What should you avoid?" },
+  { id: "final-recommendation", label: "Final recommendation" },
+  { id: "faq", label: "FAQ" },
+];
+
+const quickFacts = [
+  {
+    label: "Best for",
+    value: "Culture, food, architecture, coast, mountains, desert landscapes, and first-time adventure travel.",
+  },
+  {
+    label: "Main challenge",
+    value: "Medinas, taxis, bargaining, cash, tourist pressure, and route planning.",
+  },
+  {
+    label: "Money",
+    value: "Carry small cash notes. Cards work in many hotels and modern restaurants, but not everywhere.",
+  },
+  {
+    label: "Best time",
+    value: "Spring and autumn are usually the easiest seasons for cities, desert routes, and road trips.",
+  },
+  {
+    label: "First trip tip",
+    value: "Do fewer cities. Morocco feels bigger and more intense than it looks on a map.",
+  },
+];
+
+const faqs = [
+  {
+    question: "Is Morocco safe for tourists?",
+    answer:
+      "Morocco is widely visited by tourists, but travelers should still use normal precautions around petty theft, taxi overcharging, scams, and quiet areas after dark.",
+  },
+  {
+    question: "Do I need cash in Morocco?",
+    answer:
+      "Yes. Cards are accepted in many hotels and modern restaurants, but cash is still important for taxis, small cafes, souks, tips, and local shops.",
+  },
+  {
+    question: "Is Marrakech too intense for a first trip?",
+    answer:
+      "Marrakech can feel intense, but it is still worth visiting. It is easier when combined with calmer places like Essaouira, Rabat, or the Atlas Mountains.",
+  },
+  {
+    question: "Can I travel Morocco without a tour?",
+    answer:
+      "Yes. Many travelers visit Morocco independently using trains, buses, taxis, and private transfers. A guide can still be useful for medinas, hiking, or desert routes.",
+  },
+  {
+    question: "What should tourists wear in Morocco?",
+    answer:
+      "Dress modestly and comfortably. You do not need traditional clothing, but covering shoulders, chest, and upper legs is better in medinas, villages, and conservative areas.",
+  },
+];
+
+const relatedGuides = [
+  {
+    title: "Is Morocco Safe for Tourists?",
+    category: "Travel Advice",
+    href: "/travel-advice",
+    description: "A practical safety overview without fearmongering.",
+  },
+  {
+    title: "7 Days in Morocco: First Trip Route",
+    category: "Itinerary",
+    href: "/itineraries",
+    description: "A realistic one-week route with fewer rushed transfers.",
+  },
+  {
+    title: "Agafay vs Sahara: Which Should You Choose?",
+    category: "Comparison",
+    href: "/comparisons",
+    description: "Clear tradeoffs before booking a desert-style experience.",
+  },
+];
+
+const sidebarLinks = [
+  { label: "Morocco Travel Guide", href: "/start-here" },
+  { label: "Morocco Travel Budget", href: "/travel-advice" },
+  { label: "Best Time to Visit Morocco", href: "/travel-advice" },
+  { label: "Morocco Scams to Avoid", href: "/travel-advice" },
+];
+---
+
+<ArticleLayout
+  title={title}
+  description={description}
+  category="Travel Advice"
+  author="Morocco Unpacked"
+  publishedDate="2026-06-01"
+  updatedDate="2026-06-15"
+  readingTime="12 min read"
+  heroImage="/images/travel/marrakech.jpg"
+  heroAlt="Warm lanterns in a Marrakech medina souk"
+  heroCaption="A calm Morocco trip starts with understanding how the country works before you land."
+  breadcrumbs={breadcrumbs}
+  toc={toc}
+  faqs={faqs}
+  sidebarLinks={sidebarLinks}
+>
+  <ShortAnswerBox
+    id="short-answer"
+    label="Short answer"
+    answer="Morocco is a good destination for first-time visitors, but it is easier when you arrive prepared. The main challenge is usually not danger; it is confusion around medinas, taxis, bargaining, cash payments, tourist pressure, and long travel distances."
+  />
+
+  <section id="quick-facts">
+    <QuickFactsTable facts={quickFacts} />
+  </section>
+
+  <p>
+    Planning your first Morocco trip can feel confusing because the country is
+    easy in some ways and intense in others. You may be asking whether Morocco
+    is safe, how taxis work, how much cash to carry, what to wear, whether you
+    need a guide, and how to avoid scams without becoming rude or stressed.
+  </p>
+
+  <p>
+    Morocco is not difficult to visit, but it becomes much easier when you
+    understand how daily travel works before you arrive.
+  </p>
+
+  <section id="is-morocco-good-for-first-time-visitors">
+    <h2>Is Morocco good for first-time visitors?</h2>
+    <p>
+      Yes, Morocco can be excellent for first-time visitors, especially if you
+      enjoy culture, food, architecture, markets, coast, mountains, and desert
+      landscapes. But it is not a destination where you should arrive completely
+      blind.
+    </p>
+    <p>
+      A good first Morocco trip should balance intensity and calm. Marrakech and
+      Fes can feel busy and overwhelming. Essaouira, Rabat, Tangier, and parts
+      of the coast often feel easier for slower travel.
+    </p>
+  </section>
+
+  <LocalNoteBox>
+    <p>
+      Do not judge all of Morocco from your first hour in Marrakech. The country
+      changes a lot from city to city, and the travel experience in a busy
+      medina is very different from a coastal town or mountain village.
+    </p>
+  </LocalNoteBox>
+
+  <figure class="article-image">
+    <img src="/images/travel/fes.jpg" alt="View over the medina of Fes in Morocco" />
+    <figcaption>
+      Medinas can feel confusing at first, but they become easier when you know
+      what to expect.
+    </figcaption>
+  </figure>
+
+  <section id="is-morocco-safe-for-tourists">
+    <h2>Is Morocco safe for tourists?</h2>
+    <p>
+      Morocco receives many international visitors, and many people travel
+      around the country without serious problems. Still, safety should be
+      understood realistically.
+    </p>
+    <p>The main risks for most tourists are usually:</p>
+    <ul>
+      <li>Pickpocketing in busy places.</li>
+      <li>Taxi overcharging.</li>
+      <li>Fake guides or forced directions.</li>
+      <li>Unclear prices in tourist-heavy areas.</li>
+      <li>Getting lost in medinas.</li>
+      <li>Heat, dehydration, or travel fatigue.</li>
+    </ul>
+  </section>
+
+  <AvoidThisBox
+    title="Avoid this"
+    text="Avoid following strangers who insist that a street, gate, or attraction is closed. Sometimes it may be true, but in tourist areas it can also be a tactic to redirect you to a shop or unofficial guide."
+  />
+
+  <section id="how-does-money-work-in-morocco">
+    <h2>How does money work in Morocco?</h2>
+    <p>
+      Morocco uses the Moroccan dirham, usually written as MAD or DH. Cash is
+      still very important. Even if your hotel or a larger restaurant accepts
+      cards, many everyday travel situations work better with small cash notes.
+    </p>
+    <h3>Keep cash for</h3>
+    <ul>
+      <li>Taxis and small local transport.</li>
+      <li>Souks, snacks, tips, and public toilets.</li>
+      <li>Local cafes and small restaurants.</li>
+      <li>Small shops and luggage help.</li>
+    </ul>
+  </section>
+
+  <LocalNoteBox title="Price note">
+    <p>
+      Do not build your Morocco budget from one old blog post or one short
+      social video. Prices vary by city, season, comfort level, and how close
+      you are to tourist zones.
+    </p>
+  </LocalNoteBox>
+
+  <section id="how-should-you-get-around-morocco">
+    <h2>How should you get around Morocco?</h2>
+    <p>
+      Transport in Morocco is manageable when you choose the right option for
+      the route. Trains are useful between major cities such as Casablanca,
+      Rabat, Marrakech, Fes, Meknes, Kenitra, and Tangier.
+    </p>
+    <p>
+      Buses are useful for routes not covered well by train, such as Marrakech
+      to Essaouira or Marrakech to Agadir. Taxis are useful but require more
+      caution because prices and rules are not always clear to first-time
+      visitors.
+    </p>
+    <h3>Taxi rule for beginners</h3>
+    <p>
+      If the meter is not used, agree the price before the ride starts. Keep
+      small cash and ask your riad or hotel what a fair approximate price should
+      be.
+    </p>
+  </section>
+
+  <section id="what-should-you-avoid">
+    <h2>What should you avoid on a first Morocco trip?</h2>
+    <p>
+      Most first-trip problems come from overpacking the itinerary, moving too
+      quickly, or assuming every destination works the same way.
+    </p>
+    <AvoidThisBox
+      title="Common mistakes"
+      items={[
+        "Trying to visit too many cities in one trip.",
+        "Spending only one night in each place.",
+        "Thinking Marrakech represents all of Morocco.",
+        "Taking taxis without asking for the meter or agreeing the price.",
+        "Carrying only large cash notes.",
+        "Booking a desert trip without understanding the driving distance.",
+        "Getting angry at every sales approach instead of staying calm and clear.",
+      ]}
+    />
+  </section>
+
+  <section id="final-recommendation">
+    <h2>Final recommendation</h2>
+    <p>
+      For a first Morocco trip, choose a route that balances busy cities with
+      calmer stops. This makes the country easier to enjoy and helps avoid
+      travel fatigue.
+    </p>
+    <p>
+      If you want an easier first route, choose Marrakech with Essaouira, or
+      Tangier with Chefchaouen. If you want culture and history, choose Fes,
+      Rabat, and Marrakech using trains where possible.
+    </p>
+  </section>
+
+  <CTABox
+    title="Need help choosing the right route?"
+    description="Planning your first trip to Morocco can feel confusing. Use Morocco Unpacked to compare realistic routes before you book anything."
+    href="/plan-your-trip"
+    buttonLabel="Plan Your Trip"
+  />
+
+  <FAQ items={faqs} />
+
+  <RelatedGuides guides={relatedGuides} />
+
+  <AuthorBox
+    name="Morocco Unpacked"
+    initials="MU"
+    title="Editorial trust"
+    bio="Morocco Unpacked is an independent Morocco travel reference helping travelers plan smarter with clear guides, local perspective, and honest practical advice. We focus on route clarity, cultural context, realistic tradeoffs, and useful details before booking."
+  />
+</ArticleLayout>

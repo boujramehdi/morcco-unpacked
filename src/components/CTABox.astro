@@ -1,0 +1,24 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  href?: string;
+  buttonLabel?: string;
+}
+
+const {
+  title,
+  description,
+  href = "/plan-your-trip",
+  buttonLabel = "Plan Your Trip",
+} = Astro.props;
+---
+
+<aside class="article-cta-box">
+  <div>
+    <span class="article-box-label">Plan smarter</span>
+    <h2>{title}</h2>
+    <p>{description}</p>
+  </div>
+  <a class="btn btn-primary" href={href}>{buttonLabel}</a>
+</aside>

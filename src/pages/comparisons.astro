@@ -1,0 +1,34 @@
+---
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllArticles, getArticleCardsByCategory } from "../lib/articles";
+
+const articles = await getAllArticles();
+// Article cards below are pulled from src/content/articles by category.
+const guides = getArticleCardsByCategory(articles, "Comparisons");
+---
+
+<BaseLayout title="Comparisons" description="Morocco travel comparisons for better planning decisions.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Comparisons</span>
+      <h1>Choose with context, not guesswork.</h1>
+      <p>
+        Side-by-side guide shells for the decisions travelers often postpone
+        until they become confusing.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class:list={["container", guides.length > 0 && "guide-grid", guides.length > 0 && "guide-grid--two"]}>
+      {guides.length > 0 ? (
+        guides.map((guide) => <ArticleCard {...guide} />)
+      ) : (
+        <aside class="note-card">
+          <p>Comparison articles added to the Markdown collection will appear here automatically.</p>
+        </aside>
+      )}
+    </div>
+  </section>
+</BaseLayout>

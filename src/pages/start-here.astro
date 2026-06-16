@@ -1,0 +1,42 @@
+---
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllArticles, getArticleCardsByCategory } from "../lib/articles";
+
+const articles = await getAllArticles();
+// Article cards below are pulled from src/content/articles by category.
+const guides = getArticleCardsByCategory(articles, "Start Here");
+---
+
+<BaseLayout title="Start Here" description="Start planning Morocco with clear first-time travel guides.">
+  <section class="page-hero">
+    <div class="container intro-grid">
+      <div>
+        <span class="eyebrow">Start Here</span>
+        <h1>Start with context, then choose the details.</h1>
+        <p>
+          These guides help you understand Morocco before you decide on cities,
+          hotels, drivers, tours, or desert add-ons.
+        </p>
+      </div>
+      <aside class="note-card">
+        <p>
+          Morocco Unpacked is an independent reference blog. The goal is better
+          planning, not pushing packages.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class:list={["container", guides.length > 0 && "guide-grid"]}>
+      {guides.length > 0 ? (
+        guides.map((guide) => <ArticleCard {...guide} />)
+      ) : (
+        <aside class="note-card">
+          <p>Start Here articles added to the Markdown collection will appear here automatically.</p>
+        </aside>
+      )}
+    </div>
+  </section>
+</BaseLayout>

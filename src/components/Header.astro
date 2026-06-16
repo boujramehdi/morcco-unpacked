@@ -1,0 +1,135 @@
+---
+import { getAllArticles, resolveArticleHref } from "../lib/articles";
+
+const articles = await getAllArticles();
+const articleHref = (slug: string | string[], fallback: string) =>
+  resolveArticleHref(articles, slug, fallback);
+
+const startHereHref = articleHref("morocco-travel-guide", "/start-here");
+
+const dropdowns = [
+  {
+    label: "Destinations",
+    href: "/destinations",
+    items: [
+      { href: articleHref("marrakech-travel-guide", "/destinations"), label: "Marrakech" },
+      { href: articleHref("fes-travel-guide", "/destinations"), label: "Fes" },
+      { href: articleHref("essaouira-travel-guide", "/destinations"), label: "Essaouira" },
+      { href: articleHref("chefchaouen-travel-guide", "/destinations"), label: "Chefchaouen" },
+      { href: articleHref("tangier-travel-guide", "/destinations"), label: "Tangier" },
+      { href: articleHref("casablanca-travel-guide", "/destinations"), label: "Casablanca" },
+      { href: articleHref("rabat-travel-guide", "/destinations"), label: "Rabat" },
+      { href: articleHref("agadir-travel-guide", "/destinations"), label: "Agadir" },
+      { href: articleHref("sahara-desert-travel-guide", "/destinations"), label: "Sahara" },
+      { href: articleHref("atlas-mountains-travel-guide", "/destinations"), label: "Atlas Mountains" },
+      { href: "/destinations", label: "All Destinations" },
+    ],
+  },
+  {
+    label: "Itineraries",
+    href: "/itineraries",
+    items: [
+      { href: articleHref("3-days-in-morocco-itinerary", "/itineraries"), label: "3 Days in Morocco" },
+      { href: articleHref("5-days-in-morocco-itinerary", "/itineraries"), label: "5 Days in Morocco" },
+      { href: articleHref("7-days-in-morocco-itinerary", "/itineraries"), label: "7 Days in Morocco" },
+      { href: articleHref("10-days-in-morocco-itinerary", "/itineraries"), label: "10 Days in Morocco" },
+      { href: articleHref("14-days-in-morocco-itinerary", "/itineraries"), label: "14 Days in Morocco" },
+      { href: articleHref("morocco-without-a-car", "/itineraries"), label: "Morocco Without a Car" },
+      { href: "/itineraries", label: "All Itineraries" },
+    ],
+  },
+  {
+    label: "Travel Advice",
+    href: "/travel-advice",
+    items: [
+      { href: articleHref("is-morocco-safe", "/travel-advice"), label: "Safety" },
+      { href: articleHref("best-time-to-visit-morocco", "/travel-advice"), label: "Best Time to Visit" },
+      { href: articleHref("morocco-travel-budget", "/travel-advice"), label: "Morocco Budget" },
+      { href: articleHref("what-to-wear-in-morocco", "/travel-advice"), label: "What to Wear" },
+      { href: articleHref("morocco-scams-to-avoid", "/travel-advice"), label: "Scams" },
+      { href: articleHref("morocco-taxi-guide", "/travel-advice"), label: "Taxis & Transport" },
+      {
+        href: articleHref(["morocco-sim-card-guide", "morocco-sim-card-internet-guide"], "/travel-advice"),
+        label: "SIM Cards",
+      },
+      { href: articleHref("visiting-morocco-during-ramadan", "/travel-advice"), label: "Ramadan" },
+      { href: "/travel-advice", label: "All Travel Advice" },
+    ],
+  },
+  {
+    label: "Experiences",
+    href: "/experiences",
+    items: [
+      { href: articleHref("morocco-desert-trips", "/experiences"), label: "Desert Trips" },
+      { href: articleHref("best-day-trips-from-marrakech", "/experiences"), label: "Best Day Trips from Marrakech" },
+      { href: articleHref("morocco-food-tours-guide", "/experiences"), label: "Food Tours" },
+      { href: articleHref("morocco-hammam-guide", "/experiences"), label: "Hammams" },
+      { href: articleHref("best-riads-in-morocco", "/experiences"), label: "Riads" },
+      { href: articleHref("atlas-mountains-hiking-guide", "/experiences"), label: "Hiking" },
+      { href: articleHref("morocco-surf-guide", "/experiences"), label: "Surf" },
+      { href: "/experiences", label: "All Experiences" },
+    ],
+  },
+  {
+    label: "Comparisons",
+    href: "/comparisons",
+    items: [
+      { href: articleHref("agafay-vs-sahara", "/comparisons"), label: "Agafay vs Sahara" },
+      { href: articleHref("marrakech-vs-fes", "/comparisons"), label: "Marrakech vs Fes" },
+      { href: articleHref("essaouira-vs-agadir", "/comparisons"), label: "Essaouira vs Agadir" },
+      { href: articleHref("merzouga-vs-zagora", "/comparisons"), label: "Merzouga vs Zagora" },
+      { href: articleHref("riad-vs-hotel-morocco", "/comparisons"), label: "Riad vs Hotel" },
+      { href: "/comparisons", label: "All Comparisons" },
+    ],
+  },
+];
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Morocco Unpacked home">
+      <img class="brand-logo" src="/images/morocco-unpacked-logo.png" alt="Morocco Unpacked" />
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a class="nav-link" href={startHereHref}>Start Here</a></li>
+        {dropdowns.map((dropdown) => (
+          <li class="nav-dropdown">
+            <details>
+              <summary class="nav-link nav-link--dropdown">
+                {dropdown.label}
+                <span class="dropdown-caret" aria-hidden="true"></span>
+              </summary>
+              <div class="dropdown-panel">
+                {dropdown.items.map((item) => <a href={item.href}>{item.label}</a>)}
+              </div>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="nav-cta" href="/plan-your-trip">Plan Your Trip</a>
+
+      <details class="mobile-menu">
+        <summary aria-label="Open navigation">
+          <span class="mobile-menu-icon" aria-hidden="true"></span>
+        </summary>
+        <nav aria-label="Mobile navigation">
+          <a href={startHereHref}>Start Here</a>
+          {dropdowns.map((dropdown) => (
+            <details class="mobile-nav-section">
+              <summary>{dropdown.label}</summary>
+              <div>
+                {dropdown.items.map((item) => <a href={item.href}>{item.label}</a>)}
+              </div>
+            </details>
+          ))}
+          <a class="mobile-plan-link" href="/plan-your-trip">Plan Your Trip</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>

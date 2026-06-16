@@ -1,0 +1,46 @@
+---
+const trustItems = [
+  {
+    icon: "▧",
+    title: "Local Perspective",
+    description: "Advice from people who know Morocco.",
+  },
+  {
+    icon: "◇",
+    title: "Honest & Independent",
+    description: "No fluff, no pressure, just real guidance.",
+  },
+  {
+    icon: "△",
+    title: "Tailored to You",
+    description: "Routes based on your time, budget, and style.",
+  },
+  {
+    icon: "♙",
+    title: "Trusted Network",
+    description: "Connect with trusted local options later.",
+  },
+];
+---
+
+<section id="plan" class="cta">
+  <div class="cta-inner">
+    <div>
+      <h2>Need help choosing the right route?</h2>
+      <p>
+        Planning your first trip to Morocco can feel confusing. Use our guides
+        to compare realistic routes before you book anything.
+      </p>
+      <a href="/plan-your-trip" class="btn btn-primary">Plan Your Trip</a>
+    </div>
+    <div class="trust-grid">
+      {trustItems.map((item) => (
+        <div class="trust-item">
+          <span aria-hidden="true">{item.icon}</span>
+          <strong>{item.title}</strong>
+          <p>{item.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

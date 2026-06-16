@@ -1,0 +1,18 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  image: string;
+  href?: string;
+}
+
+const { title, description, image, href = "/guides" } = Astro.props;
+---
+
+<a href={href} class="image-card">
+  <div class="image-card__media" style={`background-image: url("${image}")`}></div>
+  <div class="image-card__body">
+    <h3>{title}</h3>
+    <p>{description}</p>
+  </div>
+</a>

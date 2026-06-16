@@ -1,0 +1,357 @@
+---
+import AdviceTile from "../components/AdviceTile.astro";
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CtaPanel from "../components/CtaPanel.astro";
+import ImageCard from "../components/ImageCard.astro";
+import MiniGuideCard from "../components/MiniGuideCard.astro";
+import RouteCard from "../components/RouteCard.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import { getAllArticles, getArticleCards, resolveArticleHref } from "../lib/articles";
+
+const heroImage = "/images/travel/marrakech.jpg";
+const articles = await getAllArticles();
+const articleHref = (slug: string | string[], fallback: string) =>
+  resolveArticleHref(articles, slug, fallback);
+
+const startGuides = [
+  {
+    title: "Morocco Travel Guide",
+    description: "Everything first-time visitors need to know.",
+    icon: "◇",
+    href: articleHref("morocco-travel-guide", "/start-here"),
+  },
+  {
+    title: "Is Morocco Safe?",
+    description: "Honest advice on safety, scams, and awareness.",
+    icon: "☂",
+    href: articleHref("is-morocco-safe", "/travel-advice"),
+  },
+  {
+    title: "Best Time to Visit",
+    description: "Weather, seasons, and the best times to go.",
+    icon: "□",
+    href: articleHref("best-time-to-visit-morocco", "/travel-advice"),
+  },
+  {
+    title: "Morocco Travel Budget",
+    description: "Daily costs, examples, and money-saving tips.",
+    icon: "▭",
+    href: articleHref("morocco-travel-budget", "/travel-advice"),
+  },
+  {
+    title: "What to Wear",
+    description: "Practical packing and dress code advice.",
+    icon: "♙",
+    href: articleHref("what-to-wear-in-morocco", "/travel-advice"),
+  },
+  {
+    title: "Morocco Scams to Avoid",
+    description: "Common scams and how to avoid them calmly.",
+    icon: "△",
+    href: articleHref("morocco-scams-to-avoid", "/travel-advice"),
+  },
+];
+
+const destinations = [
+  {
+    title: "Marrakech",
+    description: "Medina, gardens, riads, and day trips.",
+    image: heroImage,
+    href: articleHref("marrakech-travel-guide", "/destinations"),
+  },
+  {
+    title: "Fes",
+    description: "Morocco's cultural and spiritual heart.",
+    image: "/images/travel/riad.jpg",
+    href: articleHref("fes-travel-guide", "/destinations"),
+  },
+  {
+    title: "Chefchaouen",
+    description: "The blue city in the Rif Mountains.",
+    image: "/images/travel/atlas.jpg",
+    href: articleHref("chefchaouen-travel-guide", "/destinations"),
+  },
+  {
+    title: "Essaouira",
+    description: "Coastal charm, seafood, and wind.",
+    image: "/images/travel/food.jpg",
+    href: articleHref("essaouira-travel-guide", "/destinations"),
+  },
+  {
+    title: "Sahara / Merzouga",
+    description: "Golden dunes, camps, and starry skies.",
+    image: "/images/travel/sahara.jpg",
+    href: articleHref("sahara-desert-travel-guide", "/destinations"),
+  },
+  {
+    title: "Atlas Mountains",
+    description: "Scenic hiking, villages, and landscapes.",
+    image: "/images/travel/atlas.jpg",
+    href: articleHref("atlas-mountains-travel-guide", "/destinations"),
+  },
+];
+
+const itineraries = [
+  {
+    title: "3 Days in Morocco",
+    description: "Short trip ideas for first-time visitors.",
+    href: articleHref("3-days-in-morocco-itinerary", "/itineraries"),
+    path: "M10 34 C45 6, 80 45, 140 12",
+    start: { cx: 10, cy: 34 },
+    end: { cx: 140, cy: 12 },
+  },
+  {
+    title: "5 Days in Morocco",
+    description: "The perfect introduction.",
+    href: articleHref("5-days-in-morocco-itinerary", "/itineraries"),
+    path: "M12 38 C55 10, 85 42, 146 16",
+    start: { cx: 12, cy: 38 },
+    end: { cx: 146, cy: 16 },
+  },
+  {
+    title: "7 Days in Morocco",
+    description: "The most popular first trip itinerary.",
+    href: articleHref("7-days-in-morocco-itinerary", "/itineraries"),
+    path: "M14 36 C40 5, 74 42, 100 20 S132 22, 148 8",
+    start: { cx: 14, cy: 36 },
+    end: { cx: 148, cy: 8 },
+  },
+  {
+    title: "10 Days in Morocco",
+    description: "More time to explore cities and desert.",
+    href: articleHref("10-days-in-morocco-itinerary", "/itineraries"),
+    path: "M10 28 C35 8, 62 42, 90 24 S127 10, 150 32",
+    start: { cx: 10, cy: 28 },
+    end: { cx: 150, cy: 32 },
+  },
+  {
+    title: "14 Days in Morocco",
+    description: "Slow travel across the best of Morocco.",
+    href: articleHref("14-days-in-morocco-itinerary", "/itineraries"),
+    path: "M16 40 C30 6, 70 6, 86 30 S120 45, 148 12",
+    start: { cx: 16, cy: 40 },
+    end: { cx: 148, cy: 12 },
+  },
+  {
+    title: "Morocco Without a Car",
+    description: "Best routes using trains, buses, and transfers.",
+    href: articleHref("morocco-without-a-car", "/itineraries"),
+    path: "M8 32 C48 16, 80 40, 150 18",
+    start: { cx: 8, cy: 32 },
+    end: { cx: 150, cy: 18 },
+  },
+];
+
+const advice = [
+  {
+    title: "Safety",
+    description: "Is Morocco safe? What to know.",
+    icon: "◇",
+    href: articleHref("is-morocco-safe", "/travel-advice"),
+  },
+  {
+    title: "Money",
+    description: "Cash, cards, ATMs, and tipping.",
+    icon: "▣",
+    href: articleHref("morocco-travel-budget", "/travel-advice"),
+  },
+  {
+    title: "Taxis",
+    description: "How taxis work and what to expect.",
+    icon: "▤",
+    href: articleHref("morocco-taxi-guide", "/travel-advice"),
+  },
+  {
+    title: "Scams",
+    description: "Common scams and how to avoid them.",
+    icon: "△",
+    href: articleHref("morocco-scams-to-avoid", "/travel-advice"),
+  },
+  {
+    title: "Transport",
+    description: "Trains, buses, flights, and more.",
+    icon: "≋",
+    href: articleHref("morocco-taxi-guide", "/travel-advice"),
+  },
+  {
+    title: "SIM Cards",
+    description: "Staying connected in Morocco.",
+    icon: "▥",
+    href: articleHref(["morocco-sim-card-guide", "morocco-sim-card-internet-guide"], "/travel-advice"),
+  },
+  {
+    title: "Dress Code",
+    description: "What to wear and cultural tips.",
+    icon: "♙",
+    href: articleHref("what-to-wear-in-morocco", "/travel-advice"),
+  },
+  {
+    title: "Ramadan",
+    description: "What changes during Ramadan.",
+    icon: "☾",
+    href: articleHref("visiting-morocco-during-ramadan", "/travel-advice"),
+  },
+];
+
+const experiences = [
+  {
+    title: "Day Trips",
+    description: "Best trips from major cities.",
+    image: "/images/travel/riad.jpg",
+    href: articleHref("best-day-trips-from-marrakech", "/experiences"),
+  },
+  {
+    title: "Desert Trips",
+    description: "Agafay, Sahara tours, and what to expect.",
+    image: "/images/travel/sahara.jpg",
+    href: articleHref("morocco-desert-trips", "/experiences"),
+  },
+  {
+    title: "Food Experiences",
+    description: "Food tours, cooking classes, and more.",
+    image: "/images/travel/food.jpg",
+    href: articleHref("morocco-food-tours-guide", "/experiences"),
+  },
+  {
+    title: "Hammams",
+    description: "The Moroccan hammam guide.",
+    image: "/images/travel/hammam.jpg",
+    href: articleHref("morocco-hammam-guide", "/experiences"),
+  },
+  {
+    title: "Riads",
+    description: "How to choose the right riad.",
+    image: "/images/travel/riad.jpg",
+    href: articleHref("best-riads-in-morocco", "/experiences"),
+  },
+  {
+    title: "Atlas Mountains",
+    description: "Hiking, villages, and scenic landscapes.",
+    image: "/images/travel/atlas.jpg",
+    href: articleHref("atlas-mountains-hiking-guide", "/experiences"),
+  },
+];
+
+// Latest guide cards are pulled from src/content/articles automatically.
+const latestGuides = getArticleCards(articles, 6);
+---
+
+<BaseLayout
+  title="Morocco Unpacked"
+  description="Clear, honest Morocco travel guides from a local perspective."
+>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Morocco travel, clearly explained</span>
+        <h1>Understand Morocco before you travel.</h1>
+        <p>
+          Clear, honest Morocco travel guides from a local perspective - built
+          to help you plan smarter, avoid tourist traps, and choose the right
+          route before booking anything.
+        </p>
+        <div class="hero-buttons">
+          <a href="/start-here" class="btn btn-primary">Start Here</a>
+          <a href="/guides" class="btn btn-secondary">Explore Guides</a>
+        </div>
+      </div>
+
+      <div class="hero-image" style={`--hero-image: url("${heroImage}")`}>
+        <div class="hero-card">
+          <strong>Local perspective. Honest planning.</strong>
+          <span>
+            Guides for safety, routes, taxis, money, desert trips, cities, and
+            real travel decisions.
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="container">
+      <SectionHeader
+        title="Start planning with confidence"
+        description="New to Morocco? Begin with the guides that answer the questions most travelers ask first."
+        href="/start-here"
+        linkLabel="View all start here ->"
+      />
+      <div class="mini-grid">
+        {startGuides.map((guide) => <MiniGuideCard {...guide} />)}
+      </div>
+    </div>
+  </section>
+
+  <section id="destinations" class="section--tinted">
+    <div class="container">
+      <SectionHeader
+        title="Explore Morocco by destination"
+        description="From imperial cities to coastal towns and the Sahara, explore the best places to visit in Morocco."
+        href="/destinations"
+        linkLabel="View all destinations ->"
+      />
+      <div class="image-grid">
+        {destinations.map((destination) => <ImageCard {...destination} />)}
+      </div>
+    </div>
+  </section>
+
+  <section id="itineraries">
+    <div class="container">
+      <SectionHeader
+        title="Choose the right Morocco route"
+        description="Realistic itineraries to help you make the most of your time."
+        href="/itineraries"
+        linkLabel="View all itineraries ->"
+      />
+      <div class="route-grid">
+        {itineraries.map((route) => <RouteCard {...route} />)}
+      </div>
+    </div>
+  </section>
+
+  <section id="advice" class="section--tinted">
+    <div class="container">
+      <SectionHeader
+        title="Practical travel advice"
+        description="Tips that save you time, money, and stress."
+        href="/travel-advice"
+        linkLabel="View all travel advice ->"
+      />
+      <div class="advice-grid">
+        {advice.map((tile) => <AdviceTile {...tile} />)}
+      </div>
+    </div>
+  </section>
+
+  <section id="experiences">
+    <div class="container">
+      <SectionHeader
+        title="Understand Morocco's experiences"
+        description="Plan better, book smarter, and know what to expect."
+        href="/experiences"
+        linkLabel="View all experiences ->"
+      />
+      <div class="image-grid">
+        {experiences.map((experience) => <ImageCard {...experience} />)}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <SectionHeader
+        title="Latest Morocco travel guides"
+        description="Fresh guides to help you plan smarter."
+        href="/guides"
+        linkLabel="View all guides ->"
+      />
+      <div class="post-grid">
+        {latestGuides.map((guide) => <ArticleCard {...guide} />)}
+      </div>
+    </div>
+  </section>
+
+  <CtaPanel />
+</BaseLayout>

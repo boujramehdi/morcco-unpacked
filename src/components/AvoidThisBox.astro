@@ -1,0 +1,20 @@
+---
+interface Props {
+  title?: string;
+  text?: string;
+  items?: string[];
+}
+
+const { title = "Avoid this", text, items = [] } = Astro.props;
+---
+
+<aside class="article-callout article-callout--avoid">
+  <h3>{title}</h3>
+  {text && <p>{text}</p>}
+  {items.length > 0 && (
+    <ul>
+      {items.map((item) => <li>{item}</li>)}
+    </ul>
+  )}
+  {!text && items.length === 0 && <slot />}
+</aside>

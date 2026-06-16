@@ -1,0 +1,14 @@
+---
+interface Props {
+  answer?: string;
+  label?: string;
+  id?: string;
+}
+
+const { answer, label = "Short answer", id } = Astro.props;
+---
+
+<section class="short-answer-box" id={id} aria-label={label}>
+  <span class="article-box-label">{label}</span>
+  {answer ? <p>{answer}</p> : <slot />}
+</section>

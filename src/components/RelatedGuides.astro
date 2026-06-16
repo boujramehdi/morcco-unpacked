@@ -1,0 +1,28 @@
+---
+interface RelatedGuide {
+  title: string;
+  category: string;
+  href: string;
+  description?: string;
+}
+
+interface Props {
+  guides: RelatedGuide[];
+  title?: string;
+}
+
+const { guides, title = "Related guides" } = Astro.props;
+---
+
+<section class="related-guides">
+  <h2>{title}</h2>
+  <div class="related-guides__grid">
+    {guides.map((guide) => (
+      <a class="related-guide-card" href={guide.href}>
+        <span>{guide.category}</span>
+        <h3>{guide.title}</h3>
+        {guide.description && <p>{guide.description}</p>}
+      </a>
+    ))}
+  </div>
+</section>

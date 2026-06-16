@@ -1,0 +1,54 @@
+---
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const steps = [
+  {
+    title: "Pick the Season",
+    category: "Step 01",
+    description: "Start with weather, holidays, Ramadan, heat, coast conditions, and mountain access.",
+  },
+  {
+    title: "Choose the Route Shape",
+    category: "Step 02",
+    description: "Decide whether your trip should center on cities, coast, mountains, desert, or a mix.",
+  },
+  {
+    title: "Set the Pace",
+    category: "Step 03",
+    description: "Plan around transfer time and avoid losing the trip to back-to-back travel days.",
+  },
+  {
+    title: "Match Stays to the Trip",
+    category: "Step 04",
+    description: "Choose riads, hotels, guesthouses, and locations that support the kind of days you want.",
+  },
+];
+---
+
+<BaseLayout title="Plan Your Trip" description="Plan a Morocco trip with a clear, independent framework.">
+  <section class="page-hero">
+    <div class="container intro-grid">
+      <div>
+        <span class="eyebrow">Plan Your Trip</span>
+        <h1>A simple framework for building a Morocco itinerary.</h1>
+        <p>
+          Plan from the big decisions down: season, route shape, pace,
+          transport, stay style, and the experiences that actually fit.
+        </p>
+      </div>
+      <aside class="note-card">
+        <p>
+          This page is a planning hub, not a booking funnel. It is designed to
+          help travelers make their own choices with more confidence.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container guide-grid guide-grid--two">
+      {steps.map((guide) => <ArticleCard href="/plan-your-trip" {...guide} />)}
+    </div>
+  </section>
+</BaseLayout>

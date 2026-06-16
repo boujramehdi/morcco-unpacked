@@ -1,0 +1,31 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  href?: string;
+  path?: string;
+  start?: { cx: number; cy: number };
+  end?: { cx: number; cy: number };
+}
+
+const {
+  title,
+  description,
+  href = "/itineraries",
+  path = "M10 34 C45 6, 80 45, 140 12",
+  start = { cx: 10, cy: 34 },
+  end = { cx: 140, cy: 12 },
+} = Astro.props;
+---
+
+<a class="route-card" href={href}>
+  <div class="route-line" aria-hidden="true">
+    <svg viewBox="0 0 160 48" role="img">
+      <path d={path} fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5"></path>
+      <circle cx={start.cx} cy={start.cy} r="4"></circle>
+      <circle class="route-line__end" cx={end.cx} cy={end.cy} r="4"></circle>
+    </svg>
+  </div>
+  <h3>{title}</h3>
+  <p>{description}</p>
+</a>

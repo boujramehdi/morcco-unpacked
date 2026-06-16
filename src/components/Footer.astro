@@ -1,0 +1,71 @@
+---
+const columns = [
+  {
+    title: "Explore",
+    links: [
+      { href: "/start-here", label: "Start Here" },
+      { href: "/destinations", label: "Destinations" },
+      { href: "/itineraries", label: "Itineraries" },
+      { href: "/travel-advice", label: "Travel Advice" },
+      { href: "/experiences", label: "Experiences" },
+    ],
+  },
+  {
+    title: "Guides",
+    links: [
+      { href: "/guides", label: "All Guides" },
+      { href: "/comparisons", label: "Comparisons" },
+      { href: "/plan-your-trip", label: "Plan Your Trip" },
+    ],
+  },
+  {
+    title: "About",
+    links: [
+      { href: "/about", label: "About" },
+      { href: "/editorial-policy", label: "Editorial Policy" },
+      { href: "/contact", label: "Contact" },
+      { href: "/privacy-policy", label: "Privacy Policy" },
+      { href: "/affiliate-disclosure", label: "Affiliate Disclosure" },
+    ],
+  },
+];
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="/images/morocco-unpacked-logo.png" alt="Morocco Unpacked" />
+        <p>
+          Morocco Unpacked is an independent Morocco travel reference helping
+          travelers plan smarter with clear guides from a local perspective.
+        </p>
+      </div>
+
+      {columns.map((column) => (
+        <nav aria-label={`${column.title} links`}>
+          <h4>{column.title}</h4>
+          <ul>
+            {column.links.map((item) => (
+              <li><a href={item.href}>{item.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      ))}
+
+      <div>
+        <h4>Get trip tips</h4>
+        <p>Join our newsletter and get honest Morocco travel advice straight to your inbox.</p>
+        <form class="newsletter">
+          <input type="email" name="email" placeholder="Email address" aria-label="Email address" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Morocco Unpacked. All rights reserved.</span>
+      <span>Made with clarity in Morocco.</span>
+    </div>
+  </div>
+</footer>

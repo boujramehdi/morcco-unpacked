@@ -1,0 +1,19 @@
+---
+interface Props {
+  name: string;
+  bio: string;
+  initials?: string;
+  title?: string;
+}
+
+const { name, bio, initials = "MU", title = "About the author" } = Astro.props;
+---
+
+<aside class="author-box">
+  <div class="author-avatar" aria-hidden="true">{initials}</div>
+  <div>
+    <span class="article-box-label">{title}</span>
+    <h3>{name}</h3>
+    <p>{bio}</p>
+  </div>
+</aside>

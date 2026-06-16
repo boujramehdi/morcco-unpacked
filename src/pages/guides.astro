@@ -1,0 +1,28 @@
+---
+import ArticleCard from "../components/ArticleCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getAllArticles, getArticleCards } from "../lib/articles";
+
+const articles = await getAllArticles();
+// Article cards below are pulled from src/content/articles via the articles collection.
+const guides = getArticleCards(articles);
+---
+
+<BaseLayout title="All Guides" description="Browse Morocco Unpacked guides by theme.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">All Guides</span>
+      <h1>Morocco guides for clear, independent planning.</h1>
+      <p>
+        Browse the core guide library by theme. Published articles are pulled
+        automatically from the Morocco Unpacked article collection.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container guide-grid">
+      {guides.map((guide) => <ArticleCard {...guide} />)}
+    </div>
+  </section>
+</BaseLayout>
