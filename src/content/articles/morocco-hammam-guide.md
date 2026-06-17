@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-hammam-guide/morocco-hammam-guide-hero.webp"
-featuredImageAlt: "Traditional Moroccan hammam interior with warm tiles and steam"
+featuredImage: "/images/travel/morocco-hammam-guide-hero.webp"
+featuredImageAlt: "Traditional Moroccan hammam interior details"
 shortAnswer: "A Moroccan hammam is a traditional steam bath and exfoliation experience using heat, black soap, and a kessa glove. Local hammams are more authentic and cheaper, but less private and less guided. Tourist hammams, riad hammams, and spa hammams are easier for first-time visitors because staff explain the process and provide more comfort."
 quickFacts:
   - label: "Best for first-timers"

@@ -7,12 +7,23 @@ import ImageCard from "../components/ImageCard.astro";
 import MiniGuideCard from "../components/MiniGuideCard.astro";
 import RouteCard from "../components/RouteCard.astro";
 import SectionHeader from "../components/SectionHeader.astro";
-import { getAllArticles, getArticleCards, resolveArticleHref } from "../lib/articles";
+import {
+  getAllArticles,
+  getArticleCards,
+  getArticleSlug,
+  getSafeArticleImage,
+  resolveArticleHref,
+} from "../lib/articles";
 
 const heroImage = "/images/travel/marrakech.jpg";
 const articles = await getAllArticles();
+const articlesBySlug = new Map(articles.map((article) => [getArticleSlug(article), article]));
 const articleHref = (slug: string | string[], fallback: string) =>
   resolveArticleHref(articles, slug, fallback);
+const articleImage = (slug: string, fallback: string) => {
+  const article = articlesBySlug.get(slug);
+  return article ? getSafeArticleImage(article.data.featuredImage) : fallback;
+};
 
 const startGuides = [
   {
@@ -57,37 +68,37 @@ const destinations = [
   {
     title: "Marrakech",
     description: "Medina, gardens, riads, and day trips.",
-    image: heroImage,
+    image: articleImage("marrakech-travel-guide", heroImage),
     href: articleHref("marrakech-travel-guide", "/destinations"),
   },
   {
     title: "Fes",
     description: "Morocco's cultural and spiritual heart.",
-    image: "/images/travel/riad.jpg",
+    image: articleImage("fes-travel-guide", "/images/travel/fes.jpg"),
     href: articleHref("fes-travel-guide", "/destinations"),
   },
   {
     title: "Chefchaouen",
     description: "The blue city in the Rif Mountains.",
-    image: "/images/travel/atlas.jpg",
+    image: articleImage("chefchaouen-travel-guide", "/images/travel/chefchaouen.jpg"),
     href: articleHref("chefchaouen-travel-guide", "/destinations"),
   },
   {
     title: "Essaouira",
     description: "Coastal charm, seafood, and wind.",
-    image: "/images/travel/food.jpg",
+    image: articleImage("essaouira-travel-guide", "/images/travel/essaouira.jpg"),
     href: articleHref("essaouira-travel-guide", "/destinations"),
   },
   {
     title: "Sahara / Merzouga",
     description: "Golden dunes, camps, and starry skies.",
-    image: "/images/travel/sahara.jpg",
+    image: articleImage("sahara-desert-travel-guide", "/images/travel/sahara.jpg"),
     href: articleHref("sahara-desert-travel-guide", "/destinations"),
   },
   {
     title: "Atlas Mountains",
     description: "Scenic hiking, villages, and landscapes.",
-    image: "/images/travel/atlas.jpg",
+    image: articleImage("atlas-mountains-travel-guide", "/images/travel/atlas.jpg"),
     href: articleHref("atlas-mountains-travel-guide", "/destinations"),
   },
 ];
@@ -198,7 +209,7 @@ const experiences = [
   {
     title: "Day Trips",
     description: "Best trips from major cities.",
-    image: "/images/travel/riad.jpg",
+    image: articleImage("best-day-trips-from-marrakech", "/images/travel/atlas.jpg"),
     href: articleHref("best-day-trips-from-marrakech", "/experiences"),
   },
   {
@@ -210,13 +221,13 @@ const experiences = [
   {
     title: "Food Experiences",
     description: "Food tours, cooking classes, and more.",
-    image: "/images/travel/food.jpg",
+    image: articleImage("morocco-food-tours-guide", "/images/travel/food.jpg"),
     href: articleHref("morocco-food-tours-guide", "/experiences"),
   },
   {
     title: "Hammams",
     description: "The Moroccan hammam guide.",
-    image: "/images/travel/hammam.jpg",
+    image: articleImage("morocco-hammam-guide", "/images/travel/hammam.jpg"),
     href: articleHref("morocco-hammam-guide", "/experiences"),
   },
   {

@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/fes-travel-guide/fes-travel-guide-hero.webp"
-featuredImageAlt: "Historic Fes medina with traditional architecture and old city streets in Morocco"
+featuredImage: "/images/travel/fes-travel-guide-hero.webp"
+featuredImageAlt: "Historic street in the old medina of Fes"
 shortAnswer: "Fes is worth visiting if you want Morocco’s deepest old-medina atmosphere, historic streets, madrasas, tanneries, crafts, traditional food, and cultural heritage. It is more complex and less easy than Marrakech, so most first-time visitors should stay two nights and consider a licensed local guide for the medina."
 quickFacts:
   - label: "Best for"

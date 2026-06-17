@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/7-days-in-morocco-itinerary/7-days-in-morocco-itinerary-hero.webp"
-featuredImageAlt: "Morocco travel route with Marrakech, Sahara Desert, Fes, and coastal cities"
+featuredImage: "/images/travel/7-days-in-morocco-itinerary-hero.webp"
+featuredImageAlt: "Morocco landscape for a one week travel route"
 shortAnswer: "Seven days in Morocco is enough for a great first trip, but not enough to see the whole country. The best classic itinerary is Marrakech, the High Atlas route, Ait Ben Haddou, Dades or Todra, Merzouga Sahara Desert, and Fes. If you want less driving, skip the Sahara and choose Marrakech, the Atlas Mountains, and Essaouira instead."
 quickFacts:
   - label: "Best classic route"

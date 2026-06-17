@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-food-tours-guide/morocco-food-tours-guide-hero.webp"
-featuredImageAlt: "Moroccan street food and spices displayed in a busy Marrakech medina market"
+featuredImage: "/images/travel/food.jpg"
+featuredImageAlt: "Moroccan food and spices in a local market"
 shortAnswer: "A Morocco food tour is worth it if you want to try local food beyond tourist restaurants, understand what to order, and feel more confident eating in medinas and markets. Marrakech is the easiest city for a first food tour, while Fes is better for traditional food depth. Choose a cooking class instead if you want hands-on learning rather than guided tastings."
 quickFacts:
   - label: "Best city for first food tour"

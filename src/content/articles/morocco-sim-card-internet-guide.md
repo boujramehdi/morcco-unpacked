@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-sim-card-internet-guide/morocco-sim-card-internet-guide-hero.webp"
-featuredImageAlt: "Traveler using mobile internet on a smartphone in Morocco"
+featuredImage: "/images/travel/morocco-sim-card-internet-guide-hero.webp"
+featuredImageAlt: "Traveler using a smartphone while visiting Morocco"
 shortAnswer: "For most travelers, the easiest Morocco internet setup is to install an eSIM before arrival if your phone supports it, then buy a local SIM later only if you need more data or better value. Maroc Telecom is usually the safer choice for wider routes, Orange is easy and tourist-friendly, and Inwi can be good for data-heavy city travelers."
 quickFacts:
   - label: "Main operators"

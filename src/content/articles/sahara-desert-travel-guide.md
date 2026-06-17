@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/sahara-desert-travel-guide/sahara-desert-travel-guide-hero.webp"
+featuredImage: "/images/travel/sahara-desert-travel-guide-hero.webp"
 featuredImageAlt: "Camel caravan crossing the Sahara Desert dunes near Merzouga in Morocco"
 shortAnswer: "The Sahara Desert is worth visiting if you have enough time for the long journey. For most first-time visitors, Merzouga and Erg Chebbi are the best choice for classic dunes, camel rides, desert camps, sunset, sunrise, and desert scenery. Avoid rushing it into a 1-night trip from Marrakech unless you accept that most of the experience will be driving."
 quickFacts:

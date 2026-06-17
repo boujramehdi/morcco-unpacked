@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/tangier-travel-guide/tangier-travel-guide-hero.webp"
+featuredImage: "/images/travel/tangier-travel-guide-hero.webp"
 featuredImageAlt: "Tangier coastline and medina overlooking the sea in northern Morocco"
 shortAnswer: "Tangier is worth visiting if your Morocco route includes the north, Spain-to-Morocco travel, Chefchaouen, Tetouan, Asilah, or the coast. It is best for sea views, medina walks, the Kasbah, cafés, Cap Spartel, the Caves of Hercules, and northern Moroccan atmosphere. For most first-time visitors, one or two days is enough."
 quickFacts:

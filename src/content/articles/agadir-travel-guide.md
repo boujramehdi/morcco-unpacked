@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/agadir-travel-guide/agadir-travel-guide-hero.webp"
-featuredImageAlt: "Agadir beach and marina with the Atlantic coast in southern Morocco"
+featuredImage: "/images/travel/essaouira.jpg"
+featuredImageAlt: "Atlantic coast scenery in Morocco"
 shortAnswer: "Agadir is worth visiting if you want beach, sun, resorts, family-friendly hotels, easy relaxation, seafood, and nearby day trips. It is not the best city for classic old-medina atmosphere, but it is one of Morocco’s easiest cities for a relaxed coastal holiday."
 quickFacts:
   - label: "Best for"

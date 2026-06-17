@@ -14,8 +14,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "https://images.unsplash.com/photo-1597212720416-d7f9dc08a773?auto=format&fit=crop&w=1600&q=80"
-featuredImageAlt: "Warm Moroccan medina street with traditional architecture"
+featuredImage: "/images/travel/marrakech.jpg"
+featuredImageAlt: "Warm street in the Marrakech medina for first-time visitors"
 shortAnswer: "Morocco is a good destination for first-time visitors, but it is easier when you understand taxis, cash, medinas, tourist pressure, transport, dress expectations, and travel distances before arriving. For a first trip, do not try to see everything. Choose a simple route, leave space between travel days, and learn the basic local rules before you go."
 quickFacts:
   - label: "Is Morocco good for first-time visitors?"

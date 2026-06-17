@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/casablanca-travel-guide/casablanca-travel-guide-hero.webp"
+featuredImage: "/images/travel/casablanca-travel-guide-hero.webp"
 featuredImageAlt: "Hassan II Mosque and Casablanca coastline beside the Atlantic Ocean"
 shortAnswer: "Casablanca is worth visiting for one day or one night, especially if you arrive through Mohammed V Airport or want to see the Hassan II Mosque. It is not the best city for a classic Morocco medina experience, but it is useful, modern, coastal, and culturally interesting."
 quickFacts:

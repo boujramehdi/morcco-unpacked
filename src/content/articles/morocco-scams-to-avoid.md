@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-scams-to-avoid/morocco-scams-to-avoid-hero.webp"
-featuredImageAlt: "Busy Moroccan medina street with shops and travelers walking carefully"
+featuredImage: "/images/travel/marrakech.jpg"
+featuredImageAlt: "Busy Marrakech medina street with local shops"
 shortAnswer: "The main Morocco scams to avoid are fake guides, taxi overcharging, henna pressure, restaurant surprise charges, photo fees, souk overpricing, wrong-way helpers, tannery shopping pressure, ATM or card fraud, and unrealistic tour offers. Most are avoidable if you ask prices first, use licensed guides, keep valuables secure, and do not follow random people in medinas."
 quickFacts:
   - label: "Most common scam"

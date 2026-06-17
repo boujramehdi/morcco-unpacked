@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-taxi-guide/morocco-taxi-guide-hero.webp"
+featuredImage: "/images/travel/morocco-taxi-guide-hero.webp"
 featuredImageAlt: "Official Moroccan taxis waiting on a city street"
 shortAnswer: "In Morocco, use petit taxis for short rides inside cities and grand taxis for longer routes, shared rides, airport transfers, nearby towns, and private hires. Ask for the meter in petit taxis. If there is no meter, agree the price before entering. Confirm whether the price is total or per person."
 quickFacts:

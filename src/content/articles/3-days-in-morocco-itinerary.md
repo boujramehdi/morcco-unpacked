@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/3-days-in-morocco-itinerary/3-days-in-morocco-itinerary-hero.webp"
-featuredImageAlt: "Traveler walking through a warm Marrakech medina street during a short Morocco trip"
+featuredImage: "/images/travel/3-days-in-morocco-itinerary-hero.webp"
+featuredImageAlt: "Warm Marrakech medina street for a short Morocco trip"
 shortAnswer: "Three days in Morocco is enough for a first taste, but not enough to see the whole country. For most first-time visitors, the best 3-day Morocco itinerary is based in Marrakech, with one nearby day trip to the Atlas Mountains, Agafay Desert, Ourika Valley, or Essaouira. Do not try to fit Marrakech, Fes, Chefchaouen, the Sahara, and Casablanca into only three days."
 quickFacts:
   - label: "Best base"

@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/5-days-in-morocco-itinerary/5-days-in-morocco-itinerary-hero.webp"
-featuredImageAlt: "Traveler planning a five day Morocco itinerary with Marrakech, Essaouira, mountains, and desert routes"
+featuredImage: "/images/travel/5-days-in-morocco-itinerary-hero.webp"
+featuredImageAlt: "Moroccan landscape for a five day itinerary"
 shortAnswer: "Five days in Morocco is enough for a memorable first trip if you choose one clear route, but not enough to see the whole country. For most first-time visitors, the best 5-day Morocco itinerary is Marrakech, the Atlas Mountains or Agafay, Essaouira, and back to Marrakech. Choose the Sahara only if it is your main priority and you accept long driving days."
 quickFacts:
   - label: "Best first-time route"

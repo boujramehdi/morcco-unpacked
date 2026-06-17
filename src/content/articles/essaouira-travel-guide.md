@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/essaouira-travel-guide/essaouira-travel-guide-hero.webp"
-featuredImageAlt: "Essaouira medina ramparts beside the Atlantic Ocean in Morocco"
+featuredImage: "/images/travel/essaouira-travel-guide-hero.webp"
+featuredImageAlt: "Essaouira medina and Atlantic coast in Morocco"
 shortAnswer: "Essaouira is worth visiting if you want a relaxed coastal Morocco city with a walkable medina, ramparts, seafood, beach walks, art shops, Atlantic air, and a calmer atmosphere than Marrakech. One or two nights is ideal for most travelers. A day trip from Marrakech works, but it can feel rushed."
 quickFacts:
   - label: "Best for"

@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/what-to-wear-in-morocco/what-to-wear-in-morocco-hero.webp"
-featuredImageAlt: "Traveler wearing modest comfortable clothing while walking through a Moroccan medina"
+featuredImage: "/images/travel/what-to-wear-in-morocco-hero.webp"
+featuredImageAlt: "Traveler wearing modest comfortable clothing in Morocco"
 shortAnswer: "In Morocco, wear modest, loose, breathable clothing that covers your shoulders, chest, and knees in medinas, traditional neighborhoods, villages, and religious areas. Women do not need to cover their hair, but a scarf is useful. Shorts, sleeveless tops, and swimwear are best kept for beaches, pools, resorts, and private spaces."
 quickFacts:
   - label: "Best general rule"

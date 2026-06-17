@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/chefchaouen-travel-guide/chefchaouen-travel-guide-hero.webp"
-featuredImageAlt: "Blue streets of Chefchaouen in the Rif Mountains of northern Morocco"
+featuredImage: "/images/travel/chefchaouen-travel-guide-hero.webp"
+featuredImageAlt: "Blue street in Chefchaouen Morocco"
 shortAnswer: "Chefchaouen is worth visiting if your Morocco route includes northern Morocco. It is best for blue medina streets, mountain views, calm walking, the Kasbah, Ras El Ma, the Spanish Mosque viewpoint, and Akchour if you have extra time. For most first-time visitors, one night is better than a rushed day trip."
 quickFacts:
   - label: "Best for"

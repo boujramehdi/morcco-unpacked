@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/agafay-vs-sahara/agafay-vs-sahara-hero.webp"
-featuredImageAlt: "Comparison between Agafay rocky desert near Marrakech and Sahara sand dunes in Morocco"
+featuredImage: "/images/travel/sahara.jpg"
+featuredImageAlt: "Sahara desert dunes in Morocco for a desert trip comparison"
 shortAnswer: "Agafay is better for a quick and comfortable desert-style escape from Marrakech. The Sahara is better for the real sand-dune desert experience. Choose Agafay if you have one day or less. Choose the Sahara if you have at least three days and the desert is one of your main Morocco priorities."
 quickFacts:
   - label: "Best for short trips"

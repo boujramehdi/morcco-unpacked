@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-travel-budget/morocco-travel-budget-hero.webp"
+featuredImage: "/images/travel/morocco-travel-budget-hero.webp"
 featuredImageAlt: "Moroccan dirham cash, travel notes, and a phone on a café table"
 shortAnswer: "A realistic Morocco travel budget is around 800 to 1,600 MAD per person per day for a comfortable mid-range trip, not including international flights. Budget travelers can spend around 350 to 650 MAD per day, while comfortable and premium travelers can spend 1,800 MAD or much more. Morocco can be affordable, but costs rise quickly with boutique riads, private drivers, desert trips, rooftop restaurants, hammams, and shopping."
 quickFacts:

@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/merzouga-vs-zagora/merzouga-vs-zagora-hero.webp"
-featuredImageAlt: "Comparison of Merzouga sand dunes and Zagora Draa Valley desert route in Morocco"
+featuredImage: "/images/travel/merzouga-vs-zagora-hero.webp"
+featuredImageAlt: "Moroccan desert landscape for comparing Merzouga and Zagora"
 shortAnswer: "Merzouga is better if you want the classic Morocco Sahara experience with tall orange dunes, Erg Chebbi, desert camps, camel rides, sunrise, sunset, and dramatic photography. Zagora is better if you only have two days from Marrakech and want a shorter desert-style route through the Draa Valley, palm groves, kasbahs, and southern scenery."
 quickFacts:
   - label: "Best classic Sahara dunes"

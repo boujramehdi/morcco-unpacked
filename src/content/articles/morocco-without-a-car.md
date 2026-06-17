@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/morocco-without-a-car/morocco-without-a-car-hero.webp"
-featuredImageAlt: "Traveler at a Moroccan train station planning a Morocco trip without a car"
+featuredImage: "/images/travel/morocco-without-a-car-hero.webp"
+featuredImageAlt: "Moroccan transport scene for traveling without a car"
 shortAnswer: "Yes, you can travel Morocco without a car. Most first-time visitors do not need to rent a car. Use trains for Casablanca, Rabat, Tangier, Fes, and Marrakech; buses or transfers for Essaouira and Chefchaouen; and organized tours or private drivers for the Sahara Desert, Dades Valley, Todra Gorge, and Atlas Mountains."
 quickFacts:
   - label: "Do you need a car?"

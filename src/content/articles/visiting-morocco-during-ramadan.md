@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/visiting-morocco-during-ramadan/visiting-morocco-during-ramadan-hero.webp"
+featuredImage: "/images/travel/visiting-morocco-during-ramadan-hero.webp"
 featuredImageAlt: "Moroccan Ramadan table with harira, dates, chebakia, tea, and traditional iftar food"
 shortAnswer: "Yes, Morocco is worth visiting during Ramadan if you are flexible, respectful, and prepared for a different daily rhythm. Tourists are not expected to fast, but it is better to eat and drink discreetly during daylight hours. Many local restaurants close during the day, while hotels, riads, tourist areas, malls, and modern districts usually have some options."
 quickFacts:

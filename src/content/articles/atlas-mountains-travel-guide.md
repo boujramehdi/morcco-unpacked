@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/atlas-mountains-travel-guide/atlas-mountains-travel-guide-hero.webp"
-featuredImageAlt: "High Atlas Mountains landscape with valleys and traditional villages in Morocco"
+featuredImage: "/images/travel/atlas.jpg"
+featuredImageAlt: "Atlas Mountains landscape near Marrakech"
 shortAnswer: "The Atlas Mountains are worth visiting if you want nature, mountain views, Amazigh villages, hiking, valleys, waterfalls, cooler air, and a break from Marrakech. For most first-time visitors, Imlil or Ourika Valley is the easiest Atlas Mountains experience. Mount Toubkal is better for serious hikers, not casual day-trippers."
 quickFacts:
   - label: "Best for"

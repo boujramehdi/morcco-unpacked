@@ -17,8 +17,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/best-time-to-visit-morocco/best-time-to-visit-morocco-hero.webp"
-featuredImageAlt: "Warm Moroccan landscape with blue sky and traditional architecture"
+featuredImage: "/images/travel/marrakech.jpg"
+featuredImageAlt: "Warm Marrakech medina in clear travel weather"
 shortAnswer: "The best time to visit Morocco is usually spring or autumn, especially March to May and September to November. For most first-time visitors, April, May, September, and October are the easiest months because they work well for Marrakech, Fes, Essaouira, the Atlas Mountains, and desert routes. July and August can be difficult inland, while winter can be pleasant for cities but cold at night."
 quickFacts:
   - label: "Best overall time"

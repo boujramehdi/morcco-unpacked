@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/marrakech-travel-guide/marrakech-travel-guide-hero.webp"
-featuredImageAlt: "Warm Marrakech medina street with traditional red walls and local shops"
+featuredImage: "/images/travel/marrakech-travel-guide-hero.webp"
+featuredImageAlt: "Warm street in the Marrakech medina"
 shortAnswer: "Marrakech is worth visiting, especially for first-time visitors who want riads, souks, gardens, food, architecture, hammams, rooftop views, and easy day trips. But it is also one of Morocco’s most intense cities. Most travelers should spend 2 to 4 days in Marrakech, stay in the right area, plan their medina arrival carefully, ask prices first, and balance the city with a calmer destination if possible."
 quickFacts:
   - label: "Is Marrakech worth visiting?"

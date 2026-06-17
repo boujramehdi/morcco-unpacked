@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/articles/rabat-travel-guide/rabat-travel-guide-hero.webp"
+featuredImage: "/images/travel/rabat-travel-guide-hero.webp"
 featuredImageAlt: "Hassan Tower and historic columns in Rabat, Morocco"
 shortAnswer: "Rabat is worth visiting if you want a calmer, cleaner, and easier Moroccan city with history, ocean air, museums, relaxed walking, and good train connections. It is not as intense as Marrakech or Fes, but for most first-time visitors, one full day or one night is enough."
 quickFacts:

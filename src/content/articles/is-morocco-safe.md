@@ -17,8 +17,8 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/is-morocco-safe.jpg"
-featuredImageAlt: "Tourists walking through a warm Moroccan medina street"
+featuredImage: "/images/travel/is-morocco-safe.webp"
+featuredImageAlt: "Travelers walking through a Moroccan medina street"
 shortAnswer: "Morocco is generally safe for tourists, especially in established tourist areas such as Marrakech, Fes, Essaouira, Chefchaouen, Tangier, Rabat, Agadir, the Atlas Mountains, and popular desert routes. Tourism is important in Morocco, and visitors are usually treated with attention and protection. The main issues first-time travelers should prepare for are scams, taxi overcharging, fake guides, unwanted attention, unclear prices, and petty theft in crowded places."
 quickFacts:
   - label: "Is Morocco safe for tourists?"
