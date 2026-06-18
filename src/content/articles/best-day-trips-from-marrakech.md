@@ -18,7 +18,7 @@ secondaryKeywords:
 datePublished: "2026-06-15"
 dateModified: "2026-06-15"
 author: "Morocco Unpacked"
-featuredImage: "/images/travel/atlas.jpg"
+featuredImage: "/images/travel/best-day-trips-from-marrakech-hero.webp"
 featuredImageAlt: "Atlas Mountains landscape on a day trip from Marrakech"
 shortAnswer: "The best day trips from Marrakech for most first-time visitors are the Atlas Mountains, Agafay Desert, Essaouira, and Ourika Valley. Ouzoud Waterfalls and Ait Ben Haddou can be worth visiting, but they make long travel days. The Sahara Desert is not a proper day trip from Marrakech and should be planned as a multi-day route."
 quickFacts:

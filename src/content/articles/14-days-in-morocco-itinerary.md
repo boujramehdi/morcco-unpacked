@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/travel/sahara.jpg"
-featuredImageAlt: "Sahara desert dunes for a two week Morocco itinerary"
+featuredImage: "/images/travel/14-days-in-morocco-itinerary-hero.webp"
+featuredImageAlt: "Scenic Morocco route for a two week itinerary"
 shortAnswer: "Fourteen days is enough for a complete first Morocco trip if you move in one direction and avoid unnecessary backtracking. The best classic 14-day Morocco itinerary is Casablanca, Rabat, Tangier, Chefchaouen, Fes, Sahara Desert, Dades Valley, Ait Ben Haddou, Marrakech, and Essaouira."
 quickFacts:
   - label: "Best classic route"

@@ -18,8 +18,8 @@ secondaryKeywords:
 datePublished: "2026-06-16"
 dateModified: "2026-06-16"
 author: "Morocco Unpacked"
-featuredImage: "/images/travel/sahara.jpg"
-featuredImageAlt: "Sahara dunes during a longer Morocco itinerary"
+featuredImage: "/images/travel/10-days-in-morocco-itinerary-hero.webp"
+featuredImageAlt: "Scenic Morocco route for a 10 day itinerary"
 shortAnswer: "Ten days is enough for a strong first Morocco trip. You can see Marrakech, Fes, the Sahara Desert, Atlas and kasbah landscapes, and either Chefchaouen or Essaouira. You can include both Chefchaouen and Essaouira, but the route becomes busier. For a smoother trip, skip one of them."
 quickFacts:
   - label: "Best classic route"
